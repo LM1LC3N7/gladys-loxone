@@ -129,3 +129,5 @@ renommée apparaît dans la liste quelques secondes plus tard.
 - **Une commande échoue avec « may not control this block »** : donnez à
   l'utilisateur Loxone le droit de le piloter, ou le bloc est protégé par un
   mot de passe de visualisation (pas encore pris en charge).
+
+Loxone et son logo sont des marques de LOXONE Electronics GmbH, tout comme Miniserver. Cette intégration est non officielle, sans lien avec Loxone ni approuvée par Loxone.

@@ -118,3 +118,5 @@ seconds later.
 - **A command fails with "may not control this block"**: give the Loxone user
   the right to control it, or the block is secured by a visualisation
   password (not supported yet).
+
+Loxone and its logo are trademarks of LOXONE Electronics GmbH, as is Miniserver. This integration is unofficial and is not affiliated with, endorsed or sponsored by Loxone.

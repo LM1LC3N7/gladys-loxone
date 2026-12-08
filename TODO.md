@@ -199,3 +199,4 @@ loxone`: 0), none on GitHub (only this repository) nor on the forum (only
 - The connection test opens its own connection (a second client for a few
   seconds) and kills its token.
 - Gladys `gladys_version >= 5.1.0` (text select options, thermostat preset).
+- 2026-12-08 — Logo: not found; www.loxone.com answers with a Cloudflare 'Access blocked' page to this machine on most requests (press page included), so no logo or kit could be read, no retry; holder read once in the homepage footer data: LOXONE Electronics GmbH. No THIRD_PARTY_NOTICES.md in this repo (README, docs/en.md, docs/fr.md only). To retry from another network.

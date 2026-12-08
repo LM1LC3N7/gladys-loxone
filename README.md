@@ -113,6 +113,4 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 ## License
 
-Apache-2.0 (see NOTICE for the third-party credits). Loxone and Miniserver are
-trademarks of Loxone Electronics GmbH; this project is not affiliated with
-Loxone.
+Apache-2.0 (see NOTICE for the third-party credits). Loxone and its logo are trademarks of LOXONE Electronics GmbH, as is Miniserver. This integration is unofficial and is not affiliated with, endorsed or sponsored by Loxone.

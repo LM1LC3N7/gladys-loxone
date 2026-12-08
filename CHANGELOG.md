@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for Loxone (no logo: none could be taken from the official site)
+
 ## [0.1.2] - 2026-12-03
 
 ### Security
